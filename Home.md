@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/b4dab99a-e073-43f1-a95d-e291875006e4)
+![enderscythewiki](https://github.com/user-attachments/assets/cac83209-d964-4ce4-8218-f44b3ad2c6ce)
 
 # What is EnderScythe?
 ![Static Badge](https://img.shields.io/badge/Version-v1.1-blue?color=A020F0)
@@ -18,3 +18,5 @@ To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resource
 
 # Dependencies
 **EnderScythe** currently require **WorldGuard** dependency. This will be removed in the future since is not a must have.
+
+![image](https://github.com/user-attachments/assets/b4dab99a-e073-43f1-a95d-e291875006e4)
