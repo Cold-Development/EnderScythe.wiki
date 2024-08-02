@@ -8,13 +8,13 @@
 **Note** that this plugin is not using any custom resource pack nor a custom item. The Scythe seen in photos is from my texturepack replacing a hoe.
 
 # Support
-If you need any help with our plugins, including any questions to ask, any bugs to report, or you just want to chat, [join my Discord server](https://discord.colddev.dev)! We offer support through our server, so feel welcome to join if you need any assistance.
+If you need any help with our plugins, including any questions to ask, any bugs to report, or you just want to chat, [join our Discord server](https://discord.colddev.dev)! We offer support through our server, so feel welcome to join if you need any assistance.
 
  
 
 # Download & Installation
 ### How to Install
-To install the plugin, [visit my Spigot page](https://www.spigotmc.org/resources/enderscythe.118275/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a EnderScythe folder in the /plugins/EnderScythe directory, which contains all of the configuration files and data files for EnderScythe.
+To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/enderscythe.118275/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a EnderScythe folder in the /plugins/EnderScythe directory, which contains all of the configuration files and data files for EnderScythe.
 
 # Dependencies
 **EnderScythe** currently require **WorldGuard** dependency. This will be removed in the future since is not a must have.
