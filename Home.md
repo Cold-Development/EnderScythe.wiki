@@ -15,4 +15,4 @@ If you need any help with our plugins, including any questions to ask, any bugs 
 To install the plugin, [visit my Spigot page](https://www.spigotmc.org/resources/enderscythe.118275/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a EnderScythe folder in the /plugins/EnderScythe directory, which contains all of the configuration files and data files for EnderScythe.
 
 # Dependencies
-EnderScythe currently require **WorldGuard** dependency. This fill be removed in the future since its not a must have.
+EnderScythe currently require **WorldGuard** dependency. This will be removed in the future since is not a must have.
