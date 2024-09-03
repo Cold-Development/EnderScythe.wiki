@@ -1,7 +1,7 @@
 ![enderscythewiki](https://github.com/user-attachments/assets/cac83209-d964-4ce4-8218-f44b3ad2c6ce)
 
 # What is EnderScythe?
-![Static Badge](https://img.shields.io/badge/Version-v1.1-blue?color=A020F0)
+![Static Badge](https://img.shields.io/badge/Version-v1.4-blue?color=A020F0)
 
 **EnderScythe** is a powerful Minecraft plugin that introduces a unique weapon - the Ender Scythe. Players can upgrade this special scythe to netherite while retaining its unique properties. The plugin supports multiple levels, with configurable damage, cooldown, and range. The scythe cannot be crafted but can be upgraded using a special item.
 
